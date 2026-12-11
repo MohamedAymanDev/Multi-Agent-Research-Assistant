@@ -1,0 +1,10 @@
+[project]
+name = "Multi-Agent-Research-Assistant"
+version = "1.0.0"
+description = "A supervisor-based multi-agent system built with LangGraph."
+requires-python = ">=3.13.7"
+
+
+dependencies = [
+    "pydantic"
+]
